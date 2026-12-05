@@ -145,7 +145,45 @@
 
 ## 📱 صور من التطبيق
 
-### الدخول والرئيسية ومتابعة الخدام
+### 🙋 الخادم
+
+كل اللي الخادم محتاجه في يوم الخدمة وطول الأسبوع، في إيده:
+
+- **الرئيسية** — الاجتماع الجاي وفاضل عليه قد إيه، متوسط الحضور، ومين محتاج
+  افتقاد دلوقتي.
+- **تسجيل الحضور** — دوسة على كل طفل، مع التناول والاعتراف، ونسبة الحضور
+  بتتحسب وإنت بتسجّل. وبيشتغل من غير نت.
+- **مخدوميني** — كل طفل بنسبة حضوره، وفلاتر: محتاج افتقاد، جدد، وأعياد
+  الميلاد.
+- **ملف المخدوم** — حضور آخر ١٢ أسبوع، والبيانات، واتصال أو رسالة لولي الأمر
+  بدوسة.
+- **الافتقاد** — اللي غاب بيظهر هنا: اتصال، زيارة، أو «تم». ولو مش هتقدر
+  تفتقد الأسبوع ده، دوس «مش هقدر أفتقد» وأمين الفصل يسلّمه لخادم تاني.
+- **متابعتي الأسبوعية** — الخادم يسجّل بنفسه: حضرت، حضّرت الدرس، اجتماع
+  الخدام، التناول، الافتقاد، وآخر اعتراف — وشكل آخر ١٢ أسبوع قدامه.
+- **تقارير فصلي** و**تقويم الفصل** — المواعيد اللي بيشوفها كل خدام الفصل،
+  ومعاها مواعيد الخدمة من أمين الخدمة.
+
+<p align="center">
+  <img src="screenshots/servant-home.png" width="240" alt="رئيسية الخادم" />
+  <img src="screenshots/servant-attendance.png" width="240" alt="تسجيل الحضور" />
+  <img src="screenshots/servant-kids.png" width="240" alt="مخدوميني" />
+</p>
+
+<p align="center">
+  <img src="screenshots/servant-profile.png" width="240" alt="ملف المخدوم" />
+  <img src="screenshots/servant-visitation.png" width="240" alt="الافتقاد" />
+  <img src="screenshots/servant-week.png" width="240" alt="متابعتي الأسبوعية" />
+</p>
+
+<p align="center">
+  <img src="screenshots/servant-reports.png" width="240" alt="تقارير الفصل" />
+  <img src="screenshots/servant-calendar.png" width="240" alt="تقويم الفصل" />
+</p>
+
+### 🧭 أمين الخدمة
+
+#### الدخول والرئيسية ومتابعة الخدام
 
 <p align="center">
   <img src="screenshots/login.png" width="240" alt="الدخول" />
@@ -153,7 +191,7 @@
   <img src="screenshots/servants-followup.png" width="240" alt="متابعة الخدام" />
 </p>
 
-### التقارير
+#### التقارير
 
 <p align="center">
   <img src="screenshots/reports.png" width="240" alt="التقارير" />
@@ -161,14 +199,14 @@
   <img src="screenshots/report-servant.png" width="240" alt="تقرير خادم" />
 </p>
 
-### أعياد الميلاد والهدايا
+#### أعياد الميلاد والهدايا
 
 <p align="center">
   <img src="screenshots/birthdays.png" width="240" alt="أعياد الميلاد" />
   <img src="screenshots/gift-list.png" width="240" alt="قايمة الهدايا" />
 </p>
 
-### التقويم
+#### التقويم
 
 <p align="center">
   <img src="screenshots/calendar.png" width="240" alt="التقويم" />
